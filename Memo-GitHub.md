@@ -1,4 +1,4 @@
-git ~ = revenir sur home dans le terminal 
+* git ~ = revenir sur home dans le terminal 
 git init = creation du repo
 git remote add (le nom du repo créer sur git) + espace url du repo distant 
 
